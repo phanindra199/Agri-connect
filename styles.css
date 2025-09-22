@@ -53,6 +53,172 @@
   .cats{display:flex;gap:6px}
   .footer{text-align:center;padding:12px;color:var(--muted);font-size:13px}
   .toast{position:fixed;left:50%;transform:translateX(-50%);bottom:26px;background:#222;color:#fff;padding:10px 14px;border-radius:8px}
+ 
+ /* Enhanced Farmer Features Styles */
+ .listing-card.enhanced {
+   border-left: 4px solid var(--green);
+   background: linear-gradient(135deg, #fff 0%, #f8fff8 100%);
+ }
+ 
+ .listing-card.marketplace {
+   border-left: 4px solid var(--blue);
+   background: linear-gradient(135deg, #fff 0%, #f8f9ff 100%);
+ }
+ 
+ .listing-actions {
+   display: flex;
+   flex-direction: column;
+   gap: 8px;
+   min-width: 120px;
+ }
+ 
+ .listing-actions button.small {
+   padding: 6px 10px;
+   font-size: 12px;
+   border-radius: 6px;
+ }
+ 
+ .delivery-badge {
+   display: inline-block;
+   padding: 4px 8px;
+   border-radius: 12px;
+   font-size: 11px;
+   font-weight: 600;
+   margin-top: 4px;
+ }
+ 
+ .delivery-badge.delivery {
+   background: #e8f5e8;
+   color: var(--green);
+ }
+ 
+ .delivery-badge.pickup {
+   background: #fff3e0;
+   color: var(--orange);
+ }
+ 
+ .date-added {
+   font-size: 11px;
+   color: var(--muted);
+   margin-left: 8px;
+ }
+ 
+ /* Price Guide Styles */
+ .price-item {
+   display: flex;
+   justify-content: space-between;
+   align-items: center;
+   padding: 8px 0;
+   border-bottom: 1px solid #f0f0f0;
+ }
+ 
+ .crop-name {
+   font-weight: 600;
+   min-width: 80px;
+ }
+ 
+ .price-range {
+   color: var(--muted);
+   font-size: 13px;
+   flex: 1;
+   text-align: center;
+ }
+ 
+ .price-suggest {
+   background: var(--green);
+   color: white;
+   border: 0;
+   padding: 4px 8px;
+   border-radius: 4px;
+   font-size: 11px;
+   cursor: pointer;
+ }
+ 
+ /* Analytics Styles */
+ .analytics-grid {
+   display: grid;
+   grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+   gap: 16px;
+   margin-bottom: 20px;
+ }
+ 
+ .stat-card {
+   background: white;
+   padding: 20px;
+   border-radius: 12px;
+   text-align: center;
+   box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+   border-left: 4px solid var(--green);
+ }
+ 
+ .stat-number {
+   font-size: 24px;
+   font-weight: 700;
+   color: var(--green);
+   margin-bottom: 4px;
+ }
+ 
+ .stat-label {
+   font-size: 12px;
+   color: var(--muted);
+   text-transform: uppercase;
+   letter-spacing: 0.5px;
+ }
+ 
+ .top-products {
+   background: white;
+   padding: 16px;
+   border-radius: 12px;
+   box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+ }
+ 
+ .product-stat {
+   padding: 8px 0;
+   border-bottom: 1px solid #f5f5f5;
+   display: flex;
+   justify-content: space-between;
+ }
+ 
+ .product-stat:last-child {
+   border-bottom: none;
+ }
+ 
+ /* Enhanced Form Styles */
+ select {
+   padding: 10px;
+   border-radius: 8px;
+   border: 1px solid #e6e6e6;
+   background: white;
+   font-family: inherit;
+ }
+ 
+ .form-group {
+   margin-bottom: 16px;
+ }
+ 
+ .form-group label {
+   display: block;
+   margin-bottom: 6px;
+   font-weight: 600;
+   color: #333;
+ }
+ 
+ /* Responsive improvements */
+ @media (max-width: 768px) {
+   .listing-card {
+     flex-direction: column;
+     gap: 12px;
+   }
+   
+   .listing-actions {
+     flex-direction: row;
+     justify-content: space-between;
+   }
+   
+   .analytics-grid {
+     grid-template-columns: 1fr;
+   }
+ }
   .benefits-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
